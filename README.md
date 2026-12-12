@@ -1,2 +1,2 @@
 # MVC-Exam-Porject
-Exam 
+HomeController'da mailgonder metodunda gmail ve şifre kısmı sizinkine uygun girilmelidir.
